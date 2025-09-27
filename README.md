@@ -3,28 +3,28 @@ FunColor is a Flutter application designed to make learning and interaction enga
 
 
 ## Features 🚀 
-🔐 Authentication System: Login, Signup, and Forget Password screens.
-🌍 Multilingual Support: English & Arabic using easy_localization.
-🎨 Custom UI/UX: Gradient buttons, background layers, and themed widgets.
-🧑‍🎨 Profile Support: User profile handled via Provider.
-📱 Responsive Layout: Optimized for iPad and tablets to make the app more engaging for kids.
-🧒 Kid-Friendly Design: Simple navigation, colorful interface, and easy-to-read text.
+- 🔐 Authentication System: Login, Signup, and Forget Password screens.
+- 🌍 Multilingual Support: English & Arabic using easy_localization.
+- 🎨 Custom UI/UX: Gradient buttons, background layers, and themed widgets.
+- 🧑‍🎨 Profile Support: User profile handled via Provider.
+- 📱 Responsive Layout: Optimized for iPad and tablets to make the app more engaging for kids.
+- 🧒 Kid-Friendly Design: Simple navigation, colorful interface, and easy-to-read text.
 
 ##  Widgets & Packages Used 🧩
-- Widgets
-. TextFormField → For login and signup forms.
-. GradientButton (custom) → For consistent styled buttons.
-. PopupMenuButton / DropdownButton → For language selector.
-. Container, Stack, Positioned → For layered backgrounds.
-. Navigator → For smooth screen navigation.
+### Widgets
+- TextFormField → For login and signup forms.
+- GradientButton (custom) → For consistent styled buttons.
+- PopupMenuButton / DropdownButton → For language selector.
+- Container, Stack, Positioned → For layered backgrounds.
+- Navigator → For smooth screen navigation.
   
-- Packages
-. easy_localization → For translation and localization.
-. provider → For state management.
-. flutter/material.dart → Core Flutter widgets and Material Design.
-. dots_indicator: ^4.0.1
-. shimmer: ^3.0.0
-. image_picker: ^1.2.0
+### Packages
+- easy_localization → For translation and localization.
+- provider → For state management.
+- flutter/material.dart → Core Flutter widgets and Material Design.
+- dots_indicator: ^4.0.1
+- shimmer: ^3.0.0
+- image_picker: ^1.2.0
 
 ## Setup Instructions 🛠️
 1. Install flutter
