@@ -1,0 +1,20 @@
+{
+  "signup": "إنشاء حساب",
+  "login": "تسجيل الدخول",
+  "username": "اسم المستخدم",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "retype_password": "إعادة كلمة المرور",
+  "next": "التالي",
+  "already_have_account": "هل لديك حساب بالفعل؟",
+  "dont_have_an_account" : "ليس لديك حساب؟",
+  "forget_password" : "نسيت الرمز السري؟",
+  "invalid_email_or_password" : "هناك خطا في الايميل او الرمز السري",
+  "username_is_required" : "مطلوب ادخال اسم المستخدم",
+  "password_is_required" : "مطلوب ادخال الرمز السري",
+  "email_is_required" : "مطلوب ادخال الايميل",
+  "password_doesnt_match" : "الرمز السري لايتوافق",
+  "please_retype_password" : "اعد ادخال الرمز السري من فضلك",
+  "password_condition" : "يجب ان لايقل عن ٦ حروف",
+  "valid_email" : "ادخل ايميل صحيح"
+}
